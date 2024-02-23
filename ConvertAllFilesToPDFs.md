@@ -1,7 +1,11 @@
 # 概要
 <p>指定したフォルダ内に含まれるExcelブックをPDF化します。<br>
-CubePDFが必要なので、持ってない場合はダウンロードしてください。<br>
+ここではCubePDFを使ってます。持ってない場合はダウンロードしてください。<br>
 <a href="https://www.cube-soft.jp/cubepdf/">https://www.cube-soft.jp/cubepdf/</a></p>
+
+<p>Microsoft標準のPDF変換でもいいかもしれません(ファイルによってはズレることがありますが)。<br>
+UI要素を変更すれば動作できると思うので、是非試してみてください。<br>
+![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/650dfda0-31cf-42bb-a77c-41eccfbf1241)</p>
 
 # 全体フロー(Main)
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/a5fcf16c-7c97-4877-b6b0-f214097e52c6)
