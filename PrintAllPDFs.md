@@ -5,8 +5,8 @@
 # 全体フロー
 ## Main
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/cb8d4f5a-401e-4844-8aaa-9c621a43d013)
-![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/66a33d58-39f9-42b7-9ff8-2fe60cbf952f)
-![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/6d395e90-7ca5-4bf3-977c-8914bf1e0be5)
+![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/b4ee5928-5667-4f8f-81fd-afef3ce9cec7)
+![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/604565ea-ba93-43b2-acda-2531aef148c8)
 
 # UI要素
 ## Adobe Acrobat Reader DC
