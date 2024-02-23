@@ -4,8 +4,8 @@
 <a href="https://www.cube-soft.jp/cubepdf/">https://www.cube-soft.jp/cubepdf/</a></p>
 
 <p>Microsoft標準のPDF変換でもいいかもしれません(ファイルによってはズレることがありますが)。<br>
-UI要素を変更すれば動作できると思うので、是非試してみてください。<br>
-![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/650dfda0-31cf-42bb-a77c-41eccfbf1241)</p>
+UI要素を変更すれば動作できると思うので、是非試してみてください。</p>
+![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/67d817f0-2ca2-4d25-b5f6-00dac1e90e7e)
 
 # 全体フロー(Main)
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/a5fcf16c-7c97-4877-b6b0-f214097e52c6)
