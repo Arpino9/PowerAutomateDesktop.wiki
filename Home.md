@@ -11,7 +11,7 @@
 <p>基本的にテキストファイルをフロー画面に貼り付けるだけです。</p>
 
 <p>詳細はコチラ<br>
-<a href="https://powerplatformnikki.com/powerautomatefordesktophowtoshareflow/">https://powerplatformnikki.com/powerautomatefordesktophowtoshareflow/</a></p>
+<a href="https://www.a-c-japan.com/solution/rpa/power-automate-flow-copy/">https://www.a-c-japan.com/solution/rpa/power-automate-flow-copy/</a></p>
 
 # PADのダウンロード方法
 <p>Microsoft公式サイトからダウンロードしてください。<br>
