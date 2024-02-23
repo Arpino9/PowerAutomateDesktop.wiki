@@ -23,5 +23,5 @@ UI要素を変更すれば動作できると思うので、是非試してみて
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/06f4f61a-bc16-45f1-8222-ed7acdf8de55)
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/eacdd427-58b9-4a17-b50c-98b423907be9)
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/1b73352c-ee88-4cf5-92e0-22544777ee50)
-![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/3445d400-2f4b-47bd-85a3-1252eed3f5f9)
+![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/baa27f08-1273-4e7d-8376-7c224391ed24)
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/8ec5bb60-5e04-45ee-864d-3296ad60fe27)
