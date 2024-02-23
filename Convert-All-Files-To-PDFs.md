@@ -1,7 +1,7 @@
 # 概要
-指定したフォルダ内に含まれるExcelブックをPDF化します。
-CubePDFが必要なので、持ってない場合はダウンロードしてください。
-https://www.cube-soft.jp/cubepdf/
+<p>指定したフォルダ内に含まれるExcelブックをPDF化します。<br>
+CubePDFが必要なので、持ってない場合はダウンロードしてください。<br>
+<a href="https://www.cube-soft.jp/cubepdf/">https://www.cube-soft.jp/cubepdf/</a></p>
 
 # 全体フロー(Main)
 ![image](https://github.com/Arpino9/Power-Automate-Desktop/assets/77906739/a5fcf16c-7c97-4877-b6b0-f214097e52c6)
