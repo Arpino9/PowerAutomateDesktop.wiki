@@ -1,3 +1,6 @@
+# 該当テキストファイル
+<a href="https://github.com/Arpino9/PowerAutomateDesktop/tree/main/DividePDF">DividePDF</a>
+
 # 概要
 <p>指定されたPDFを1ページずつ分割します。<br>
 分割されたPDFは、選択されたPDFと同じ階層に出力されます。</p>
