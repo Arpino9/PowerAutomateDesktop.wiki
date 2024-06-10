@@ -1,7 +1,7 @@
 # CommandPrompt：コマンドプロンプト実行
 
 ## 該当テキストファイル
-<a href="https://github.com/Arpino9/PowerAutomateDesktop/blob/main/CommandPrompt/Main.txt">CommandPrompt</a>
+<a href="https://github.com/Arpino9/PowerAutomateDesktop/blob/main/CommandPrompt/Main.txt">Main</a>
 
 ## 概要
 <p>頻繁に実行するコマンドを登録することで、コマンドプロンプトを円滑に実行します。</p>
