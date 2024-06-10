@@ -1,7 +1,7 @@
 # RecognizeImage：画像認識
 
 ## 該当テキストファイル
-<a href="https://github.com/Arpino9/PowerAutomateDesktop/blob/main/FetchExcelSheetNames/Main.txt">Main</a>
+<a href="https://github.com/Arpino9/PowerAutomateDesktop/blob/main/RecognizeImage/Main.txt">Main</a>
 
 ## 概要
 <p>画像ファイルを認識し、文字列を抽出します。抽出された文字列はExcelブックに書き出されます(保存はされません)。<br>
