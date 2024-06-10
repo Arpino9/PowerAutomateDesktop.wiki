@@ -3,7 +3,7 @@
 
 ## 概要
 <p>指定したフォルダ内に含まれるExcelブックをPDF化します。<br>
-ここではCubePDFを使ってます。持ってない場合はダウンロードしてください。<br>
+ここではCubePDFを使ってます。お持ちでない場合はダウンロードしてください。<br>
 <a href="https://www.cube-soft.jp/cubepdf/">https://www.cube-soft.jp/cubepdf/</a></p>
 
 <p>Microsoft標準のPDF変換でもいいかもしれません(ファイルによってはズレることがありますが)。<br>
